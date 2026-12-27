@@ -42,10 +42,11 @@ def test_mesma_media_e_variacao_diferente():
 
 
 def test_a_rodada_espera_a_partida_mais_longa():
-    # o mesmo sorteio, refeito à mão
-    sorteio = random.Random(2026)
-    mesas = [sorteio.choice(MURAL) for _ in range(8)]
-    assert rodada(MURAL, 8, random.Random(2026)) == max(mesas)
+    # o mesmo sorteio, refeito à mão, com sementes em que cada mesa é a última a acabar
+    for semente in range(50):
+        sorteio = random.Random(semente)
+        mesas = [sorteio.choice(MURAL) for _ in range(8)]
+        assert rodada(MURAL, 8, random.Random(semente)) == max(mesas)
 
 
 def test_quem_varia_mais_faz_a_rodada_esperar_mais():
@@ -85,6 +86,12 @@ def test_o_suspeito_tambem_pode_ser_curto():
     assert suspeitos([1, 50, 51, 52, 53, 54]) == [1]
 
 
+def test_na_divisa_ainda_nao_e_suspeito():
+    # quartis 54 e 66: a folga é 18, e a divisa é 84
+    assert suspeitos(MURAL + [84]) == []
+    assert suspeitos(MURAL + [85]) == [85]
+
+
 # ---- casos inválidos
 @pytest.mark.parametrize("conta", [media, mediana, desvio_padrao, suspeitos])
 def test_sem_valores_nao_ha_resumo(conta):
@@ -95,6 +102,11 @@ def test_sem_valores_nao_ha_resumo(conta):
 def test_um_valor_nao_tem_variacao():
     with pytest.raises(ValueError, match="dois"):
         desvio_padrao([44])
+
+
+def test_com_tres_valores_nao_ha_quartos():
+    with pytest.raises(ValueError, match="quatro"):
+        suspeitos([1, 50, 51])
 
 
 def test_rodada_sem_mesa():
