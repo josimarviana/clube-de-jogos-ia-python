@@ -10,11 +10,17 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 |---|---|
 | `laboratorio/damas.py` | o motor das damas brasileiras, com as regras do livro 1. Vem pronto. |
 | `laboratorio/vinte_e_um.py` | uma mão de 21 contra a banca, com as regras do livro 3. Vem pronto. |
+| `laboratorio/partidas.py` | aula 1: joga muitas partidas e grava uma linha por partida |
 | `tests/` | os testes, em pytest |
+| `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
 ## Como usar
 
 Você precisa do Python 3.12 ou mais novo. No Windows, troque `python3` por `py`.
+
+```bash
+python3 -m laboratorio.partidas damas 10000 --semente 2026
+```
 
 ## Como rodar os testes
 
