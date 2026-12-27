@@ -11,7 +11,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install pandas pytest
+      - run: pip install pandas matplotlib pytest
       - name: Todos os testes passam
         run: python -m pytest tests
       - name: O laboratório joga e grava
@@ -22,3 +22,8 @@ jobs:
         run: |
           python -m laboratorio.turma
           python -m laboratorio.limpeza
+      - name: Os gráficos saem da tabela limpa
+        if: hashFiles('laboratorio/graficos.py') != ''
+        env:
+          MPLBACKEND: Agg
+        run: python -m laboratorio.graficos
