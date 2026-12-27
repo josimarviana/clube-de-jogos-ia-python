@@ -1,0 +1,18 @@
+[project]
+name = "clube-de-jogos-ia-python"
+version = "0.1.0"
+description = "Inteligência Artificial com Python, da série Clube de Jogos do Córrego Rico: o laboratório do clube"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Josimar Viana Silva" }]
+dependencies = []
+
+[project.optional-dependencies]
+testes = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["laboratorio"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

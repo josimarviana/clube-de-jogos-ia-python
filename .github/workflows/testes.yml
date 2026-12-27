@@ -1,0 +1,19 @@
+name: testes
+on: [push, pull_request]
+jobs:
+  testes:
+    strategy:
+      matrix:
+        sistema: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.sistema }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pytest
+      - name: Todos os testes passam
+        run: python -m pytest tests
+      - name: O laboratório joga e grava
+        if: hashFiles('laboratorio/partidas.py') != ''
+        run: python -m laboratorio.partidas damas 1000

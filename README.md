@@ -1,0 +1,36 @@
+# Clube de Jogos: IA em Python
+
+Repositório do livro **Inteligência Artificial com Python**, da série Clube de Jogos do Córrego Rico, de Josimar Viana Silva. O livro e as aulas estão em <https://cursos.corregorico.com.br>.
+
+Este é o **laboratório do clube**: programas que jogam milhares de partidas, guardam os resultados e respondem perguntas com eles.
+
+## O que tem aqui
+
+| Arquivo | O que é |
+|---|---|
+| `laboratorio/damas.py` | o motor das damas brasileiras, com as regras do livro 1. Vem pronto. |
+| `laboratorio/vinte_e_um.py` | uma mão de 21 contra a banca, com as regras do livro 3. Vem pronto. |
+| `tests/` | os testes, em pytest |
+
+## Como usar
+
+Você precisa do Python 3.12 ou mais novo. No Windows, troque `python3` por `py`.
+
+## Como rodar os testes
+
+```bash
+python3 -m pip install pytest
+python3 -m pytest tests
+```
+
+## Por onde começar
+
+Cada aula com código tem uma etiqueta (`aula-01`...), com os arquivos **no fim** daquela aula. A etiqueta `inicio` tem só os dois jogos prontos. Para fazer a aula 1, comece dela, num ramo seu:
+
+```bash
+git switch -c minha-aula-01 inicio
+```
+
+## Licença
+
+O código é MIT (veja `LICENSE`). Textos e imagens são CC BY 4.0.
