@@ -15,6 +15,7 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/limpeza.py` | aula 2: junta os arquivos, arruma os nomes, tira as repetidas e resume, com o pandas |
 | `laboratorio/graficos.py` | aula 3: barras, histogramas e pontos com a tabela limpa, com o matplotlib |
 | `laboratorio/medidas.py` | aula 5: média, mediana, desvio padrão, valores suspeitos e a duração do torneio |
+| `laboratorio/poquer.py` | aula 6: a chance de cada mão de pôquer, quanto a sorte varia e a curva normal |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -51,6 +52,12 @@ E veja a que horas acaba o torneio, com as medidas da aula 5:
 
 ```bash
 python3 -m laboratorio.medidas
+```
+
+Para saber de quantas em quantas mãos sai uma trinca, com a aula 6:
+
+```bash
+python3 -m laboratorio.poquer
 ```
 
 ## Como rodar os testes

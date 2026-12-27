@@ -30,3 +30,6 @@ jobs:
       - name: As medidas e a hora do torneio
         if: hashFiles('laboratorio/medidas.py') != ''
         run: python -m laboratorio.medidas
+      - name: As mãos de pôquer, na conta e no sorteio
+        if: hashFiles('laboratorio/poquer.py') != ''
+        run: python -m laboratorio.poquer
