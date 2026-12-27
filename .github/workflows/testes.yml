@@ -11,9 +11,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install pytest
+      - run: pip install pandas pytest
       - name: Todos os testes passam
         run: python -m pytest tests
       - name: O laboratório joga e grava
         if: hashFiles('laboratorio/partidas.py') != ''
         run: python -m laboratorio.partidas damas 1000
+      - name: Os quatro arquivos da turma viram uma tabela só
+        if: hashFiles('laboratorio/limpeza.py') != ''
+        run: |
+          python -m laboratorio.turma
+          python -m laboratorio.limpeza

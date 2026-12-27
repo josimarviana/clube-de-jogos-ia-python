@@ -11,6 +11,8 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/damas.py` | o motor das damas brasileiras, com as regras do livro 1. Vem pronto. |
 | `laboratorio/vinte_e_um.py` | uma mão de 21 contra a banca, com as regras do livro 3. Vem pronto. |
 | `laboratorio/partidas.py` | aula 1: joga muitas partidas e grava uma linha por partida |
+| `laboratorio/turma.py` | aula 2: monta os quatro arquivos que a turma juntou, com os defeitos deles. Vem pronto. |
+| `laboratorio/limpeza.py` | aula 2: junta os arquivos, arruma os nomes, tira as repetidas e resume, com o pandas |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -22,10 +24,25 @@ Você precisa do Python 3.12 ou mais novo. No Windows, troque `python3` por `py`
 python3 -m laboratorio.partidas damas 10000 --semente 2026
 ```
 
+Da aula 2 em diante, o laboratório usa o [pandas](https://pandas.pydata.org). Crie um ambiente só para ele, uma vez:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate        # no Windows: .venv\Scripts\activate
+python3 -m pip install pandas pytest
+```
+
+E rode a limpeza:
+
+```bash
+python3 -m laboratorio.turma
+python3 -m laboratorio.limpeza
+```
+
 ## Como rodar os testes
 
 ```bash
-python3 -m pip install pytest
+python3 -m pip install pandas pytest
 python3 -m pytest tests
 ```
 
