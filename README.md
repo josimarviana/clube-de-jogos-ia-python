@@ -14,6 +14,7 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/turma.py` | aula 2: monta os quatro arquivos que a turma juntou, com os defeitos deles. Vem pronto. |
 | `laboratorio/limpeza.py` | aula 2: junta os arquivos, arruma os nomes, tira as repetidas e resume, com o pandas |
 | `laboratorio/graficos.py` | aula 3: barras, histogramas e pontos com a tabela limpa, com o matplotlib |
+| `laboratorio/medidas.py` | aula 5: média, mediana, desvio padrão, valores suspeitos e a duração do torneio |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -46,6 +47,12 @@ Com a tabela limpa, desenhe os gráficos. Eles ficam em `dados/graficos`:
 python3 -m laboratorio.graficos
 ```
 
+E veja a que horas acaba o torneio, com as medidas da aula 5:
+
+```bash
+python3 -m laboratorio.medidas
+```
+
 ## Como rodar os testes
 
 ```bash
@@ -55,7 +62,7 @@ python3 -m pytest tests
 
 ## Por onde começar
 
-Cada aula com código tem uma etiqueta (`aula-01`...), com os arquivos **no fim** daquela aula. A etiqueta `inicio` tem só os dois jogos prontos. Para fazer a aula 1, comece dela, num ramo seu:
+Cada aula com código neste repositório tem uma etiqueta (`aula-01`...), com os arquivos **no fim** daquela aula. A aula 4 fica inteira na página do livro, e não tem etiqueta. A etiqueta `inicio` tem só os dois jogos prontos. Para fazer a aula 1, comece dela, num ramo seu:
 
 ```bash
 git switch -c minha-aula-01 inicio

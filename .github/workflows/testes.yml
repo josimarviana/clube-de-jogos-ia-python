@@ -27,3 +27,6 @@ jobs:
         env:
           MPLBACKEND: Agg
         run: python -m laboratorio.graficos
+      - name: As medidas e a hora do torneio
+        if: hashFiles('laboratorio/medidas.py') != ''
+        run: python -m laboratorio.medidas
