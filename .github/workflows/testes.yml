@@ -36,3 +36,6 @@ jobs:
       - name: O intervalo de confiança do mural e do sábado
         if: hashFiles('laboratorio/amostra.py') != ''
         run: python -m laboratorio.amostra
+      - name: O valor-p do clube
+        if: hashFiles('laboratorio/hipotese.py') != ''
+        run: python -m laboratorio.hipotese

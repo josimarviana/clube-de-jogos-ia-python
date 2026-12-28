@@ -18,6 +18,7 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/poquer.py` | aula 6: a chance de cada mão de pôquer, quanto a sorte varia e a curva normal |
 | `laboratorio/torneio.py` | aula 7: as quarenta partidas do torneio de sábado. Vem pronto. |
 | `laboratorio/amostra.py` | aula 7: erro padrão, intervalo de confiança, sorteio da própria amostra e quantas partidas bastam |
+| `laboratorio/hipotese.py` | aula 8: o valor-p por sorteio, na conta e pela curva, e quantas partidas são precisas para perceber |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -66,6 +67,12 @@ Para saber quanto vale a média de poucas partidas, com a aula 7:
 
 ```bash
 python3 -m laboratorio.amostra
+```
+
+Para saber se a vantagem das brancas pode ser acaso, com a aula 8:
+
+```bash
+python3 -m laboratorio.hipotese
 ```
 
 ## Como rodar os testes
