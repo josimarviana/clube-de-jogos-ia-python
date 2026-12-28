@@ -33,3 +33,6 @@ jobs:
       - name: As mãos de pôquer, na conta e no sorteio
         if: hashFiles('laboratorio/poquer.py') != ''
         run: python -m laboratorio.poquer
+      - name: O intervalo de confiança do mural e do sábado
+        if: hashFiles('laboratorio/amostra.py') != ''
+        run: python -m laboratorio.amostra
