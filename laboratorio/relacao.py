@@ -9,7 +9,7 @@ from math import sqrt
 import pandas as pd
 
 from laboratorio.arena import PONTOS, esperado
-from laboratorio.hipotese import pela_curva
+from laboratorio.hipotese import valor_p
 from laboratorio.medidas import media
 
 AQUECIMENTO = 400          # no começo todos têm 1200, e o Elo ainda não sabe nada
@@ -88,7 +88,7 @@ def main() -> None:
         certos, total = acertos(t)
         print(f"{nome}: {len(t)} partidas")
         print(f"  brancas venceram {venceu['brancas']} de {decididas}, {venceu['brancas'] / decididas:.1%}"
-              f" (valor-p {pela_curva(int(venceu['brancas']), decididas):.1e})")
+              f" (valor-p {valor_p(int(venceu['brancas']), decididas):.1e})")
         print(f"  Elo das brancas menos o das pretas, em média: {media(x):+.0f}")
         print(f"  correlação {correlacao(x, y):.2f}; reta: {altura:.1%} + {inclinacao * 100:.1%} a cada 100 pontos")
         print(f"  com Elos iguais, brancas fazem {altura:.1%}, com margem de {margem_da_altura(x, y):.1%}")
