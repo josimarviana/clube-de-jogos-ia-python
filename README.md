@@ -24,6 +24,7 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/relatorio.py` | aula 10: refaz tudo do zero, enche as lacunas do modelo e avisa se algum número mudou |
 | `relatorio/` | aula 10: o texto do relatório, com uma lacuna em cada número (`modelo.html`), e os números aceitos pelo clube (`numeros.json`) |
 | `laboratorio/busca.py` | aula 11: a árvore de jogo, com o minimax, a poda alfa-beta e um robô que olha vários lances à frente |
+| `laboratorio/escondidas.py` | aula 12: a chance no pôquer sorteando as cartas que não se veem, e a decisão de pagar ou correr conforme o que a outra pessoa fez |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -99,6 +100,12 @@ Para ver quantas posições a poda deixa de olhar (uns quinze segundos), com a a
 
 ```bash
 python3 -m laboratorio.busca
+```
+
+Para decidir sem ver as cartas da Carla (uns dez segundos), com a aula 12:
+
+```bash
+python3 -m laboratorio.escondidas
 ```
 
 ## Como rodar os testes

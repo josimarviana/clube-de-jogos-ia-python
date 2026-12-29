@@ -49,3 +49,6 @@ jobs:
       - name: A árvore de jogo, inteira e com a poda
         if: hashFiles('laboratorio/busca.py') != ''
         run: python -m laboratorio.busca
+      - name: Pagar ou correr sem ver as cartas
+        if: hashFiles('laboratorio/escondidas.py') != ''
+        run: python -m laboratorio.escondidas
