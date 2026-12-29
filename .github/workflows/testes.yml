@@ -39,3 +39,10 @@ jobs:
       - name: O valor-p do clube
         if: hashFiles('laboratorio/hipotese.py') != ''
         run: python -m laboratorio.hipotese
+      - name: O relatório refeito do zero dá os mesmos números
+        if: hashFiles('laboratorio/relatorio.py') != ''
+        env:
+          MPLBACKEND: Agg
+        run: |
+          python -m laboratorio.relatorio
+          python -c "print(open('dados/relatorio/relatorio.html', encoding='utf-8').read()[-330:])"

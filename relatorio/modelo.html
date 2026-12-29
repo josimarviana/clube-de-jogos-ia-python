@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O que o clube descobriu</title>
+<style>
+  body { margin: 0; font: 17px/1.55 Georgia, serif; color: #2b2330; background: #fbf6f9; font-variant-numeric: lining-nums; }
+  header { background: linear-gradient(135deg, #380a24, #b0216f); color: white; padding: 2rem 1rem; }
+  header > *, main, footer { max-width: 44rem; margin-left: auto; margin-right: auto; }
+  h1 { font: 700 2rem/1.2 system-ui, sans-serif; margin-top: 0; margin-bottom: .3rem; }
+  h2 { font: 700 1.2rem/1.3 system-ui, sans-serif; color: #7a1450; border-top: 3px solid #b0216f; padding-top: .7rem; margin-top: 2rem; }
+  main, footer { padding: 0 1rem; }
+  img { width: 100%; border: 1px solid #e3cfd9; background: white; }
+  footer { font-size: .85rem; border-top: 1px solid #b0216f; padding-top: 1rem; padding-bottom: 2rem; margin-top: 2rem; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<header>
+<h1>O que o clube descobriu</h1>
+<p>Relatório da temporada, do laboratório do Clube de Jogos do Córrego Rico</p>
+</header>
+<main>
+
+<h2>Quem começa nas damas ganha mais?</h2>
+<p><strong>No clube, ainda não sabemos.</strong> As brancas venceram $clube_brancas de $clube_decididas partidas
+($clube_parte%). Isso $clube_conclui (valor-p de $clube_p).</p>
+<p>Entre os robôs, com a cor na moeda, foram $robos_brancas de $robos_decididas ($robos_parte%). Isso $robos_conclui
+(valor-p de $robos_p).</p>
+<img alt="Vitórias das brancas nos dois grupos, com a margem de cada um" src="data:image/png;base64,$figura">
+
+<h2>Quanto dura uma partida?</h2>
+<p>Em média, $lances lances, com intervalo de $lances_de a $lances_a. A conta usa $com_lances partidas do clube.</p>
+
+<h2>Pedir carta com dezesseis é burrice?</h2>
+<p>Com um dez e um seis na mão, estoura $estoura% das vezes.</p>
+
+<h2>Uma trinca é rara?</h2>
+<p>Sai uma a cada $maos_por_trinca mãos, com o baralho completo.</p>
+
+<h2>O Elo prevê quem ganha?</h2>
+<p>Entre os robôs, quem tinha mais Elo venceu $elo_certos de $elo_total partidas decididas, ou $elo_parte%.</p>
+
+<h2>O que decidimos</h2>
+<ul>
+<li>Das $linhas linhas dos quatro arquivos, ficaram $partidas partidas: mesmo jogo e mesma semente é a mesma partida.</li>
+<li>As partidas do mural sem a contagem de lances valem para saber quem venceu, e não para a duração.</li>
+<li>Do clube, entram as $mural partidas do mural e as $sabado do torneio de sábado, na folha da Ana.</li>
+<li>Cada temporada dos robôs tem $temporada partidas. As $aquecimento primeiras ficam de fora, porque o Elo ainda não sabe nada.</li>
+<li>Empates não entram na conta das brancas nem na do Elo.</li>
+<li>O limite para desconfiar do acaso é um valor-p de $limite%, escolhido antes de olhar.</li>
+</ul>
+
+<h2>O que ainda não sabemos</h2>
+<p>Se as brancas levam vantagem no clube. O plano é sortear a cor e jogar $meta partidas. Se a vantagem for de três pontos,
+isso basta para perceber em $poder_da_meta% das vezes.</p>
+<p>As sessenta moedas da aula foram jogadas à mão, e o resultado está só no caderno. Não há como refazer.</p>
+
+</main>
+<footer>
+<p><strong>Para refazer:</strong> <code>python3 -m laboratorio.relatorio</code>, com a semente $semente.</p>
+<p>Feito com $versoes.<br>Dados: $impressoes.</p>
+</footer>
+</body>
+</html>

@@ -21,6 +21,8 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/hipotese.py` | aula 8: o valor-p por sorteio, na conta e pela curva, e quantas partidas são precisas para perceber |
 | `laboratorio/arena.py` | aula 9: a temporada de dezesseis robôs de damas, com o Elo de cada um antes da partida. Vem pronto. |
 | `laboratorio/relacao.py` | aula 9: a correlação, a reta de regressão, o que sobra dela e o palpite do Elo |
+| `laboratorio/relatorio.py` | aula 10: refaz tudo do zero, enche as lacunas do modelo e avisa se algum número mudou |
+| `relatorio/` | aula 10: o texto do relatório, com uma lacuna em cada número (`modelo.html`), e os números aceitos pelo clube (`numeros.json`) |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -83,6 +85,14 @@ Para jogar a temporada dos robôs (uns dez segundos) e saber se o Elo prevê o r
 python3 -m laboratorio.arena
 python3 -m laboratorio.relacao
 ```
+
+Para refazer o relatório da temporada, do primeiro sorteio à última frase (uns vinte segundos), com a aula 10:
+
+```bash
+python3 -m laboratorio.relatorio
+```
+
+A página sai em `dados/relatorio/relatorio.html`. Se um número não for mais o que está em `relatorio/numeros.json`, o programa diz qual. Mudou de propósito? Rode de novo com `--registra`.
 
 ## Como rodar os testes
 

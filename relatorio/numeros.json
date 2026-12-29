@@ -1,0 +1,21 @@
+{
+  "linhas": 30020,
+  "partidas": 20021,
+  "mural": 20,
+  "sabado": 40,
+  "com_lances": 57,
+  "lances": 61.50877192982456,
+  "lances_de": 59.53137914560044,
+  "lances_a": 63.486164714048684,
+  "clube_brancas": 32,
+  "clube_decididas": 60,
+  "clube_p": 0.6988834276200057,
+  "robos_brancas": 804,
+  "robos_decididas": 1590,
+  "robos_p": 0.6698775426959,
+  "elo_certos": 1247,
+  "elo_total": 1584,
+  "estoura": 0.6,
+  "maos_por_trinca": 47.32954545454545,
+  "poder_da_meta": 0.7975737581522353
+}
