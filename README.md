@@ -23,6 +23,7 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/relacao.py` | aula 9: a correlação, a reta de regressão, o que sobra dela e o palpite do Elo |
 | `laboratorio/relatorio.py` | aula 10: refaz tudo do zero, enche as lacunas do modelo e avisa se algum número mudou |
 | `relatorio/` | aula 10: o texto do relatório, com uma lacuna em cada número (`modelo.html`), e os números aceitos pelo clube (`numeros.json`) |
+| `laboratorio/busca.py` | aula 11: a árvore de jogo, com o minimax, a poda alfa-beta e um robô que olha vários lances à frente |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -93,6 +94,12 @@ python3 -m laboratorio.relatorio
 ```
 
 A página sai em `dados/relatorio/relatorio.html`. Se um número não for mais o que está em `relatorio/numeros.json`, o programa diz qual. Mudou de propósito? Rode de novo com `--registra`.
+
+Para ver quantas posições a poda deixa de olhar (uns quinze segundos), com a aula 11:
+
+```bash
+python3 -m laboratorio.busca
+```
 
 ## Como rodar os testes
 

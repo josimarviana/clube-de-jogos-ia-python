@@ -46,3 +46,6 @@ jobs:
         run: |
           python -m laboratorio.relatorio
           python -c "print(open('dados/relatorio/relatorio.html', encoding='utf-8').read()[-330:])"
+      - name: A árvore de jogo, inteira e com a poda
+        if: hashFiles('laboratorio/busca.py') != ''
+        run: python -m laboratorio.busca
