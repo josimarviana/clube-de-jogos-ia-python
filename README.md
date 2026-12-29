@@ -19,6 +19,8 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/torneio.py` | aula 7: as quarenta partidas do torneio de sábado. Vem pronto. |
 | `laboratorio/amostra.py` | aula 7: erro padrão, intervalo de confiança, sorteio da própria amostra e quantas partidas bastam |
 | `laboratorio/hipotese.py` | aula 8: o valor-p por sorteio, na conta e pela curva, e quantas partidas são precisas para perceber |
+| `laboratorio/arena.py` | aula 9: a temporada de dezesseis robôs de damas, com o Elo de cada um antes da partida. Vem pronto. |
+| `laboratorio/relacao.py` | aula 9: a correlação, a reta de regressão, o que sobra dela e o palpite do Elo |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -73,6 +75,13 @@ Para saber se a vantagem das brancas pode ser acaso, com a aula 8:
 
 ```bash
 python3 -m laboratorio.hipotese
+```
+
+Para jogar a temporada dos robôs (uns dez segundos) e saber se o Elo prevê o resultado, com a aula 9:
+
+```bash
+python3 -m laboratorio.arena
+python3 -m laboratorio.relacao
 ```
 
 ## Como rodar os testes
