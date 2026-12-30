@@ -52,3 +52,6 @@ jobs:
       - name: Pagar ou correr sem ver as cartas
         if: hashFiles('laboratorio/escondidas.py') != ''
         run: python -m laboratorio.escondidas
+      - name: A dama de graça, olhando tudo e sorteando
+        if: hashFiles('laboratorio/mcts.py') != ''
+        run: python -m laboratorio.mcts
