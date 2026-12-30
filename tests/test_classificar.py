@@ -205,6 +205,16 @@ def test_a_diagonal_sao_os_acertos():
     assert sum(contas[r, r] for r in ("brancas", "pretas")) == round(acerto(modelo, PLANO) * len(PLANO))
 
 
+def test_a_linha_e_o_que_aconteceu():
+    class SempreBrancas:
+        rotulo = "vencedor"
+        def preve(self, exemplo):
+            return "brancas"
+    contas = confusao(SempreBrancas(), PLANO)
+    pretas = sum(e["vencedor"] == "pretas" for e in PLANO)
+    assert contas["pretas", "brancas"] == pretas and contas["brancas", "pretas"] == 0
+
+
 def test_a_matriz_mostra_linha_por_linha():
     texto = mostra_confusao({("a", "a"): 3, ("a", "b"): 1, ("b", "b"): 2}, ["a", "b"])
     assert texto.splitlines()[1].split() == ["a", "3", "1"]
@@ -218,9 +228,9 @@ def test_modelo_sem_atributos():
 
 
 def test_nao_treina_sem_exemplos():
-    with pytest.raises(ValueError):
+    with pytest.raises(ValueError, match="treinar sem exemplos"):
         Logistica(["x"]).treina([])
-    with pytest.raises(ValueError):
+    with pytest.raises(ValueError, match="treinar sem exemplos"):
         Vizinhos(["x"], 1).treina([])
 
 
