@@ -71,14 +71,15 @@ def na_moeda(a: int, b: int, venceu: dict, rng: random.Random) -> tuple:
     return (a, b) if rng.random() < 0.5 else (b, a)
 
 
-def temporada(partidas: int, semente: int, cor=quem_ganhou) -> list:
-    """Sorteia os pares, joga e atualiza o Elo. Cada linha traz o Elo de ANTES da partida."""
+def temporada(partidas: int, semente: int, cor=quem_ganhou, partida=joga) -> list:
+    """Sorteia os pares, joga e atualiza o Elo. Cada linha traz o Elo de ANTES da partida.
+    `partida` joga uma partida; a aula 15 troca por uma que joga igual e fotografa o tabuleiro."""
     if partidas < 1:
         raise ValueError("a temporada precisa de ao menos uma partida")
     rng, elo, venceu, linhas = random.Random(semente), dict.fromkeys(range(1, ROBOS + 1), INICIAL), {}, []
     for n in range(1, partidas + 1):
         b, p = cor(*rng.sample(range(1, ROBOS + 1), 2), venceu, rng)
-        vencedor, lances = joga(b, p, rng)
+        vencedor, lances = partida(b, p, rng)
         linhas.append({"partida": n, "brancas": f"r{b:02}", "pretas": f"r{p:02}",
                        "elo_brancas": elo[b], "elo_pretas": elo[p], "vencedor": vencedor, "lances": lances})
         muda = floor(K * (PONTOS[vencedor] - esperado(elo[b] - elo[p])) + 0.5)

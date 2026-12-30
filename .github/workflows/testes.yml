@@ -61,3 +61,6 @@ jobs:
           python -m laboratorio.turma
           python -m laboratorio.limpeza
           python -m laboratorio.aprender
+      - name: No lance 20, o Elo e as peças dizem quem vence
+        if: hashFiles('laboratorio/classificar.py') != ''
+        run: python -m laboratorio.classificar

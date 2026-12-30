@@ -28,6 +28,7 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/xadrez.py` | o motor de xadrez, com as regras do livro 2, conferido pelas contagens que os motores usam para se testar. Vem pronto. |
 | `laboratorio/mcts.py` | aula 13: a busca em árvore Monte Carlo, para o xadrez e para as damas, e o duelo com quem olha tudo |
 | `laboratorio/aprender.py` | aula 14: um modelo de tabela que aprende com exemplos, o acerto no treino e no teste, e a linha de base |
+| `laboratorio/classificar.py` | aula 15: prever o vencedor no lance 20 da liga dos robôs, com os vizinhos próximos, a regressão logística e a matriz de confusão |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -121,6 +122,12 @@ Para ver o que cada modelo acerta no treino e no teste, nas damas e no 21 (uns d
 
 ```bash
 python3 -m laboratorio.aprender
+```
+
+Para prever, no lance 20, quem vence cada partida da liga dos robôs (uns quinze segundos), com a aula 15:
+
+```bash
+python3 -m laboratorio.classificar
 ```
 
 ## Como rodar os testes
