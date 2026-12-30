@@ -9,11 +9,17 @@ def pontos(mao: list) -> int:
     return total + 10 if 1 in mao and total + 10 <= 21 else total
 
 
-def mao_de_21(rng: random.Random) -> tuple:
-    """Joga uma mão e devolve (vencedor, cartas pedidas). O jogador decide na moeda; a banca pede até 17."""
+def distribui(rng: random.Random) -> tuple:
+    """Embaralha e dá duas cartas para cada um. Devolve (monte, jogador, banca); a banca mostra a primeira."""
     monte = [min(valor, 10) for valor in range(1, 14)] * 4
     rng.shuffle(monte)
     jogador, banca = [monte.pop(), monte.pop()], [monte.pop(), monte.pop()]
+    return monte, jogador, banca
+
+
+def mao_de_21(rng: random.Random) -> tuple:
+    """Joga uma mão e devolve (vencedor, cartas pedidas). O jogador decide na moeda; a banca pede até 17."""
+    monte, jogador, banca = distribui(rng)
     pedidas = 0
     while pontos(jogador) < 21 and rng.random() < 0.5:
         jogador.append(monte.pop())

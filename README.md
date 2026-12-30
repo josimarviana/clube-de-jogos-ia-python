@@ -27,6 +27,7 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/escondidas.py` | aula 12: a chance no pôquer sorteando as cartas que não se veem, e a decisão de pagar ou correr conforme o que a outra pessoa fez |
 | `laboratorio/xadrez.py` | o motor de xadrez, com as regras do livro 2, conferido pelas contagens que os motores usam para se testar. Vem pronto. |
 | `laboratorio/mcts.py` | aula 13: a busca em árvore Monte Carlo, para o xadrez e para as damas, e o duelo com quem olha tudo |
+| `laboratorio/aprender.py` | aula 14: um modelo de tabela que aprende com exemplos, o acerto no treino e no teste, e a linha de base |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -114,6 +115,12 @@ Para ver o robô de xadrez diante da dama de graça, olhando tudo e sorteando (u
 
 ```bash
 python3 -m laboratorio.mcts
+```
+
+Para ver o que cada modelo acerta no treino e no teste, nas damas e no 21 (uns dez segundos), com a aula 14 e a tabela limpa:
+
+```bash
+python3 -m laboratorio.aprender
 ```
 
 ## Como rodar os testes

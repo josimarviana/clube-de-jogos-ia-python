@@ -55,3 +55,9 @@ jobs:
       - name: A dama de graça, olhando tudo e sorteando
         if: hashFiles('laboratorio/mcts.py') != ''
         run: python -m laboratorio.mcts
+      - name: Decorar acerta tudo no treino, e só o teste mostra o que se aprendeu
+        if: hashFiles('laboratorio/aprender.py') != ''
+        run: |
+          python -m laboratorio.turma
+          python -m laboratorio.limpeza
+          python -m laboratorio.aprender
