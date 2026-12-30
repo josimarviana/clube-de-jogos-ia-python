@@ -90,6 +90,27 @@ def test_o_comeco_da_mao_e_o_mesmo_do_jogo():
         assert registro["aberta"] == banca[0] and registro["fechada"] == banca[1]
 
 
+def test_maos_e_registro_contam_a_mesma_mao():
+    for mao in maos(200, 2026):
+        registro = do_registro(mao["semente"])
+        assert {k: mao[k] for k in registro} == registro
+
+
+def test_a_soma_conta_o_as_como_onze_quando_cabe():
+    for semente in range(2027, 3027):
+        _, jogador, _ = distribui(random.Random(semente))
+        if 1 in jogador and 10 in jogador:
+            assert do_registro(semente)["soma"] == 21
+            return
+    pytest.fail("nenhuma mão com ás e dez em mil")
+
+
+def test_distribui_nao_muda_nenhuma_mao_do_bruno():
+    """As contagens da aula 3: banca 6.335, jogador 3.221, empate 444."""
+    contas = Counter(r["vencedor"] for r in simula("21", 10_000, 2026))
+    assert contas == {"banca": 6335, "jogador": 3221, "empate": 444}
+
+
 def test_maos_seguem_as_sementes_do_bruno():
     lista = maos(20, 2026)
     assert [m["semente"] for m in lista] == list(range(2027, 2047))
