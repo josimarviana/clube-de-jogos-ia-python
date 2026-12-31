@@ -67,3 +67,6 @@ jobs:
       - name: Quanto vale uma dama, e o robô com a nota aprendida
         if: hashFiles('laboratorio/avaliar.py') != ''
         run: python -m laboratorio.avaliar
+      - name: As perguntas do truco, aprendidas dos gritos
+        if: hashFiles('laboratorio/arvores.py') != ''
+        run: python -m laboratorio.arvores
