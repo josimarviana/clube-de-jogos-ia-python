@@ -70,3 +70,6 @@ jobs:
       - name: As perguntas do truco, aprendidas dos gritos
         if: hashFiles('laboratorio/arvores.py') != ''
         run: python -m laboratorio.arvores
+      - name: Os jeitos de jogar truco, sem ninguém dizer o tipo de ninguém
+        if: hashFiles('laboratorio/estilos.py') != ''
+        run: python -m laboratorio.estilos
