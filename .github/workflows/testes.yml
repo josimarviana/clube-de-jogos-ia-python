@@ -76,3 +76,6 @@ jobs:
       - name: O modelo da hora, a validação cruzada e o erro de cada grupo
         if: hashFiles('laboratorio/metricas.py') != ''
         run: python -m laboratorio.metricas
+      - name: A rede aprende par ou ímpar, e o 21 com a coluna crua
+        if: hashFiles('laboratorio/rede.py') != ''
+        run: python -m laboratorio.rede
