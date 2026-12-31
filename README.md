@@ -34,6 +34,8 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/arvores.py` | aula 17: a árvore de decisão que escolhe as próprias perguntas, a fundura certa, a floresta e a importância dos atributos |
 | `laboratorio/mesa.py` | os sessenta robôs de truco da turma: as fichas do envelope e as mãos que cada um jogou. Vem pronto. |
 | `laboratorio/estilos.py` | aula 18: o k-médias, quantos grupos usar, a silhueta, a tabela embaralhada e quanto confiar num grupo |
+| `laboratorio/clube.py` | as partidas do clube contra o robô de damas, com a hora de cada uma. Os sócios são inventados. Vem pronto. |
+| `laboratorio/metricas.py` | aula 19: a precisão, a revocação e o F1, a validação cruzada por partida e por sócio, e o erro de cada grupo |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -151,6 +153,12 @@ Para saber quantos jeitos de jogar truco aparecem entre os robôs da turma (uns 
 
 ```bash
 python3 -m laboratorio.estilos
+```
+
+Para ver por que o modelo da hora erra todas as vitórias da noite (uns dez segundos), com a aula 19:
+
+```bash
+python3 -m laboratorio.metricas
 ```
 
 ## Como rodar os testes

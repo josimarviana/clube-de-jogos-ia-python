@@ -73,3 +73,6 @@ jobs:
       - name: Os jeitos de jogar truco, sem ninguém dizer o tipo de ninguém
         if: hashFiles('laboratorio/estilos.py') != ''
         run: python -m laboratorio.estilos
+      - name: O modelo da hora, a validação cruzada e o erro de cada grupo
+        if: hashFiles('laboratorio/metricas.py') != ''
+        run: python -m laboratorio.metricas
