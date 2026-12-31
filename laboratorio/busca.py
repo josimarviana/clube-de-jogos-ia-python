@@ -28,26 +28,27 @@ def material(jogo: Damas) -> int:
     return jogo.vez * sum(VALOR[peca] for peca in jogo.casas)
 
 
-def folha(jogo: Damas, fundo: int):
-    """A nota da posição em que a busca para, ou None se ainda há o que olhar."""
+def folha(jogo: Damas, fundo: int, avalia=material):
+    """A nota da posição em que a busca para, ou None se ainda há o que olhar.
+    `avalia` dá a nota da posição parada, para quem tem a vez; a aula 16 troca a conta das peças por outra."""
     fim = jogo.resultado()
     if fim == "empate":
         return 0
     if fim:                                     # quem tem a vez ficou sem lance: perdeu
         return -(VITORIA + fundo)               # e perder mais cedo é pior
-    return material(jogo) if fundo == 0 else None
+    return avalia(jogo) if fundo == 0 else None
 
 
 class Busca:
     """Dá notas olhando à frente e conta as posições que visita. Com poda=False, é o minimax inteiro."""
 
-    def __init__(self, poda: bool = True):
-        self.poda, self.visitas = poda, 0
+    def __init__(self, poda: bool = True, avalia=material):
+        self.poda, self.avalia, self.visitas = poda, avalia, 0
 
     def nota(self, jogo: Damas, fundo: int, alfa: int = -INFINITO, beta: int = INFINITO) -> int:
         """O que quem tem a vez garante. Com poda, só é exata se ficar entre alfa e beta."""
         self.visitas += 1
-        valor = folha(jogo, fundo)
+        valor = folha(jogo, fundo, self.avalia)
         if valor is not None:
             return valor
         melhor = -INFINITO
@@ -75,9 +76,9 @@ class Busca:
         return escolhidos, melhor
 
 
-def pensa(jogo: Damas, fundo: int, rng: random.Random):
+def pensa(jogo: Damas, fundo: int, rng: random.Random, avalia=material):
     """O lance do robô que olha `fundo` lances à frente. No empate, sorteia."""
-    return rng.choice(Busca().melhores(jogo, fundo)[0])
+    return rng.choice(Busca(avalia=avalia).melhores(jogo, fundo)[0])
 
 
 def caminhos(jogo: Damas, fundo: int) -> int:

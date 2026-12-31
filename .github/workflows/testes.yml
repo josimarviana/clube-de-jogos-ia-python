@@ -64,3 +64,6 @@ jobs:
       - name: No lance 20, o Elo e as peças dizem quem vence
         if: hashFiles('laboratorio/classificar.py') != ''
         run: python -m laboratorio.classificar
+      - name: Quanto vale uma dama, e o robô com a nota aprendida
+        if: hashFiles('laboratorio/avaliar.py') != ''
+        run: python -m laboratorio.avaliar
