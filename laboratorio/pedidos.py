@@ -94,7 +94,7 @@ def tokens(texto: str) -> int:
 
 
 def cabe(instrucao: str, pedido: str, limite: int = LIMITE) -> bool:
-    """A ida, mais o espaço reservado para a resposta, cabe no que o modelo lê de uma vez?"""
+    """A ida, mais o espaço da resposta, cabe no que o modelo lê de uma vez?"""
     return tokens(instrucao + pedido) + TAMANHO <= limite
 
 
