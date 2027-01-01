@@ -40,6 +40,7 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/tabuleiro.py` | aula 21: o tabuleiro em 128 entradas, a rede que avalia damas em Python puro e quanto vale cada peça em cada casa |
 | `laboratorio/rede-damas.json` | aula 21: os pesos já treinados, para jogar sem instalar nada |
 | `laboratorio/treino.py` | aula 21: o treino da rede, com o PyTorch. É o único arquivo que precisa dele |
+| `laboratorio/reforco.py` | aula 22: um robô que aprende a jogar 21 com a recompensa do fim da mão, e a conta exata da estratégia básica |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -190,6 +191,12 @@ python3 -m laboratorio.treino
 ```
 
 O treino grava os pesos por cima de `laboratorio/rede-damas.json`. Para voltar aos que vieram no repositório, `git restore laboratorio/rede-damas.json`.
+
+Para ver um robô aprender 21 jogando um milhão de mãos (perto de meio minuto), com a aula 22:
+
+```bash
+python3 -m laboratorio.reforco
+```
 
 ## Como rodar os testes
 

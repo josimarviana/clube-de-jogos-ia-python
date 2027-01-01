@@ -82,6 +82,9 @@ jobs:
       - name: A rede de damas, com os pesos prontos e sem PyTorch
         if: hashFiles('laboratorio/tabuleiro.py') != ''
         run: python -m laboratorio.tabuleiro
+      - name: O robô aprende 21 jogando um milhão de mãos
+        if: hashFiles('laboratorio/reforco.py') != ''
+        run: python -m laboratorio.reforco
   pytorch:
     runs-on: ubuntu-latest
     steps:
