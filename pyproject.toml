@@ -9,6 +9,7 @@ dependencies = ["pandas>=3.1", "matplotlib>=3.11"]
 
 [project.optional-dependencies]
 testes = ["pytest>=8"]
+rede = ["torch>=2.16"]
 
 [tool.setuptools]
 packages = ["laboratorio"]

@@ -37,6 +37,9 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/clube.py` | as partidas do clube contra o robô de damas, com a hora de cada uma. Os sócios são inventados. Vem pronto. |
 | `laboratorio/metricas.py` | aula 19: a precisão, a revocação e o F1, a validação cruzada por partida e por sócio, e o erro de cada grupo |
 | `laboratorio/rede.py` | aula 20: a primeira rede neural, com a ida, a volta e o gradiente descendente, no par ou ímpar e no 21 da aula 15 |
+| `laboratorio/tabuleiro.py` | aula 21: o tabuleiro em 128 entradas, a rede que avalia damas em Python puro e quanto vale cada peça em cada casa |
+| `laboratorio/rede-damas.json` | aula 21: os pesos já treinados, para jogar sem instalar nada |
+| `laboratorio/treino.py` | aula 21: o treino da rede, com o PyTorch. É o único arquivo que precisa dele |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -168,12 +171,34 @@ Para ver a rede aprender par ou ímpar e o 21 que um neurônio sozinho não apre
 python3 -m laboratorio.rede
 ```
 
+Para ver a rede de damas dar valor às peças e jogar contra as notas das aulas 11 e 16 (perto de um minuto, sem PyTorch), com a aula 21:
+
+```bash
+python3 -m laboratorio.tabuleiro
+```
+
+Para treinar a rede de novo (de meio a dois minutos), instale antes o PyTorch, na versão só para o processador. Ele ocupa perto de 1 GB. No Linux:
+
+```bash
+python3 -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+```
+
+No Windows, o mesmo comando com `py` no lugar de `python3`. No Mac, `python3 -m pip install torch`. Depois:
+
+```bash
+python3 -m laboratorio.treino
+```
+
+O treino grava os pesos por cima de `laboratorio/rede-damas.json`. Para voltar aos que vieram no repositório, `git restore laboratorio/rede-damas.json`.
+
 ## Como rodar os testes
 
 ```bash
 python3 -m pip install pandas matplotlib pytest
 python3 -m pytest tests
 ```
+
+Os testes de `tests/test_treino.py` precisam do PyTorch. Sem ele, o pytest pula esse arquivo e roda os outros.
 
 ## Por onde começar
 

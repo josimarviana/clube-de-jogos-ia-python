@@ -42,10 +42,12 @@ def atributos(casas) -> dict:
     return conta
 
 
-def fotos(partidas: int = 2_000, semente: int = 2026, desde: int = LANCE, cada: int = 5) -> list:
+def fotos(partidas: int = 2_000, semente: int = 2026, desde: int = LANCE, cada: int = 5,
+          foto=lambda jogo: atributos(jogo.casas)) -> list:
     """A liga da aula 9, com uma foto do tabuleiro a cada cinco lances, do lance `desde` em diante:
     de um lance para o outro, o tabuleiro quase não muda, e a foto seria quase repetida.
-    Só entram as posições quietas: a partida não acabou, e quem tem a vez não é obrigado a tomar."""
+    Só entram as posições quietas: a partida não acabou, e quem tem a vez não é obrigado a tomar.
+    `foto` diz o que anotar da posição; a aula 21 troca os atributos pelas casas."""
     if desde < 1 or cada < 1:
         raise ValueError("o lance e o passo começam em 1")
     rolos = []
@@ -59,7 +61,7 @@ def fotos(partidas: int = 2_000, semente: int = 2026, desde: int = LANCE, cada: 
             lances += 1
             na_hora = lances >= desde and (lances - desde) % cada == 0
             if na_hora and jogo.resultado() is None and not jogo.lances()[0][1]:
-                rolo.append({"lance": lances, **atributos(jogo.casas)})
+                rolo.append({"lance": lances, **foto(jogo)})
         rolos.append(rolo)
         return jogo.resultado(), lances
 

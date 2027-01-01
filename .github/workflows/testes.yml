@@ -79,3 +79,26 @@ jobs:
       - name: A rede aprende par ou ímpar, e o 21 com a coluna crua
         if: hashFiles('laboratorio/rede.py') != ''
         run: python -m laboratorio.rede
+      - name: A rede de damas, com os pesos prontos e sem PyTorch
+        if: hashFiles('laboratorio/tabuleiro.py') != ''
+        run: python -m laboratorio.tabuleiro
+  pytorch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instala o PyTorch só para o processador
+        if: hashFiles('laboratorio/treino.py') != ''
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install pandas matplotlib pytest
+      - name: Os testes do treino, que os outros trabalhos pulam
+        if: hashFiles('laboratorio/treino.py') != ''
+        run: python -m pytest tests/test_treino.py
+      - name: O treino inteiro, e a rede nova joga
+        if: hashFiles('laboratorio/treino.py') != ''
+        run: |
+          python -m laboratorio.treino
+          python -m laboratorio.tabuleiro
