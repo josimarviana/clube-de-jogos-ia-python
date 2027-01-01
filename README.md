@@ -47,6 +47,8 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/modelos.py` | aula 24: uma porta só para falar com um modelo de linguagem, no seu computador (Ollama), num serviço pago (Claude, OpenAI) ou nas respostas gravadas |
 | `laboratorio/comentarista.py` | aula 24: os lances viram fatos conferidos pelo motor, e um modelo narra |
 | `laboratorio/narracoes.json` | aula 24: 72 narrações, como vieram de quatro modelos, com a data, os parâmetros e o erro que a leitura achou. Vem pronto. |
+| `laboratorio/pedidos.py` | aula 25: quatro versões do pedido ao comentarista, o resumo feito pelo motor, a conta do que cabe e a medida aos pares |
+| `laboratorio/pedidos-gravados.json` | aula 25: 557 respostas, como vieram dos modelos. No grupo `mate`, o campo `erro` diz só se a narração contou um xeque-mate que não houve. Vem pronto. |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -232,6 +234,13 @@ python3 -m laboratorio.comentarista damas "23-18 11-15" --modelo claude
 ```
 
 Para a OpenAI, a variável é `OPENAI_API_KEY`, e o modelo, `openai`. No Windows, no PowerShell: `$env:ANTHROPIC_API_KEY = Read-Host "Chave"`. O pedido inteiro sai do seu computador e é cobrado por token.
+
+Para ver se mudar o pedido diminuiu as invenções, com a aula 25, também pelas respostas gravadas. O segundo comando mostra o pedido de uma partida, sem mandá-lo a ninguém:
+
+```bash
+python3 -m laboratorio.pedidos
+python3 -m laboratorio.pedidos damas "23-18 11-15" --versao resumo
+```
 
 ## Como rodar os testes
 
