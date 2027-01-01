@@ -217,7 +217,7 @@ Para ouvir o comentarista da Arena, com a aula 24, sem rede e sem chave, pelas r
 python3 -m laboratorio.comentarista
 ```
 
-Com um modelo no seu computador, pelo [Ollama](https://ollama.com) (baixa uns 3,4 GB, uma vez):
+O resto é opcional. Com um modelo no seu computador, pelo [Ollama](https://ollama.com) (baixa uns 3,4 GB, uma vez, e inventa demais para narrar sem alguém conferir):
 
 ```bash
 ollama pull qwen3.5:4b
