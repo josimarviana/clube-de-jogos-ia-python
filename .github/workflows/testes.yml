@@ -90,6 +90,11 @@ jobs:
         env:
           PYTHONUTF8: 1
         run: python -m laboratorio.textos
+      - name: O comentarista, pelas respostas gravadas
+        if: hashFiles('laboratorio/comentarista.py') != ''
+        env:
+          PYTHONUTF8: 1
+        run: python -m laboratorio.comentarista
   pytorch:
     runs-on: ubuntu-latest
     steps:

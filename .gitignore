@@ -8,3 +8,5 @@ venv/
 .vscode/
 .ipynb_checkpoints/
 dados/
+.env
+*.env

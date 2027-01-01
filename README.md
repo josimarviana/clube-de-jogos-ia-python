@@ -44,6 +44,9 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/regras.json` | aula 23: o livro de regras do clube, com os textos dos manuais "Como jogar" do site. Vem pronto. |
 | `laboratorio/perguntas.json` | aula 23: vinte e quatro dúvidas, cada uma com as palavras do livro e com as de casa. Vem pronto. |
 | `laboratorio/textos.py` | aula 23: os pedaços de um texto, os vetores, o cosseno e a busca da regra parecida, sem modelo pronto |
+| `laboratorio/modelos.py` | aula 24: uma porta só para falar com um modelo de linguagem, no seu computador (Ollama), num serviço pago (Claude, OpenAI) ou nas respostas gravadas |
+| `laboratorio/comentarista.py` | aula 24: os lances viram fatos conferidos pelo motor, e um modelo narra |
+| `laboratorio/narracoes.json` | aula 24: 72 narrações, como vieram de quatro modelos, com a data, os parâmetros e o erro que a leitura achou. Vem pronto. |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -208,6 +211,28 @@ python3 -m laboratorio.textos
 python3 -m laboratorio.textos "posso bater com uma canastra suja?"
 ```
 
+Para ouvir o comentarista da Arena, com a aula 24, sem rede e sem chave, pelas respostas gravadas:
+
+```bash
+python3 -m laboratorio.comentarista
+```
+
+Com um modelo no seu computador, pelo [Ollama](https://ollama.com) (baixa uns 3,4 GB, uma vez):
+
+```bash
+ollama pull qwen3.5:4b
+python3 -m laboratorio.comentarista damas "23-18 11-15" --modelo ollama
+```
+
+Com um serviço pago, ponha a chave no ambiente do terminal, e nunca num arquivo do repositório. No Linux e no Mac, o primeiro comando espera você colar a chave, e não a mostra:
+
+```bash
+read -rs ANTHROPIC_API_KEY && export ANTHROPIC_API_KEY
+python3 -m laboratorio.comentarista damas "23-18 11-15" --modelo claude
+```
+
+Para a OpenAI, a variável é `OPENAI_API_KEY`, e o modelo, `openai`. No Windows, no PowerShell: `$env:ANTHROPIC_API_KEY = Read-Host "Chave"`. O pedido inteiro sai do seu computador e é cobrado por token.
+
 ## Como rodar os testes
 
 ```bash
@@ -215,7 +240,7 @@ python3 -m pip install pandas matplotlib pytest
 python3 -m pytest tests
 ```
 
-Os testes de `tests/test_treino.py` precisam do PyTorch. Sem ele, o pytest pula esse arquivo e roda os outros.
+Os testes de `tests/test_treino.py` precisam do PyTorch. Sem ele, o pytest pula esse arquivo e roda os outros. Nenhum teste usa a rede, chave ou modelo de linguagem.
 
 ## Por onde começar
 
