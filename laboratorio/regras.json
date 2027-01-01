@@ -1,0 +1,372 @@
+[
+ {
+  "jogo": "damas",
+  "titulo": "O objetivo",
+  "texto": "Damas é um jogo para duas pessoas. Cada uma tem 12 peças e tenta capturar todas as peças da outra, ou deixá-la sem nenhum lance. As regras aqui são as das damas brasileiras, as mesmas do jogo que o livro constrói."
+ },
+ {
+  "jogo": "damas",
+  "titulo": "O tabuleiro",
+  "texto": "São 64 casas, e só as 32 escuras são usadas. Ponha o tabuleiro de modo que cada pessoa tenha uma casa escura no canto esquerdo, perto da sua mão. As peças comuns se chamam peões. As brancas ocupam as casas 21 a 32; as pretas, as casas 1 a 12. As brancas começam, e depois cada lado joga uma vez."
+ },
+ {
+  "jogo": "damas",
+  "titulo": "O peão",
+  "texto": "O peão anda uma casa na diagonal, sempre para a frente, até uma casa vazia. Ele não anda para trás nem para o lado. Para capturar, o peão pula por cima da peça adversária vizinha, na diagonal, e pousa na casa vazia logo depois dela. A peça pulada sai do tabuleiro. Na captura, o peão pode ir para a frente ou para trás."
+ },
+ {
+  "jogo": "damas",
+  "titulo": "Capturar é obrigatório",
+  "texto": "Esta é a regra que mais surpreende quem começa: se dá para capturar, você tem de capturar, mesmo que o lance seja ruim para você. São três partes: A captura continua. Se, depois do pulo, a mesma peça pode capturar outra, ela continua no mesmo lance, até não haver mais o que tomar. Vale a maior. Se há mais de uma captura possível, é obrigatório escolher a que toma mais peças. É a lei da maioria. Ela conta peças, e uma dama vale tanto quanto um peão. Se duas capturas empatam no número, você escolhe. As peças saem no fim. As peças tomadas só deixam o tabuleiro quando o lance termina. Durante a captura, você pode passar de novo por uma casa vazia, mas não pode pular a mesma peça duas vezes."
+ },
+ {
+  "jogo": "damas",
+  "titulo": "A dama",
+  "texto": "O peão que termina o lance na última linha do outro lado vira dama. Marque a dama com uma segunda peça por cima. Se o peão chega à última linha no meio de uma captura e ainda pode tomar outra peça como peão, ele continua e não vira dama naquele lance. A dama anda quantas casas quiser na diagonal, para a frente e para trás, enquanto as casas estiverem vazias. Para capturar, ela não precisa estar ao lado da outra peça. Basta haver caminho livre até ela e pelo menos uma casa vazia logo depois, e a dama escolhe em qual das casas vazias vai parar. Se de alguma delas dá para tomar mais peças, vale a lei da maioria."
+ },
+ {
+  "jogo": "damas",
+  "titulo": "Como a partida termina",
+  "texto": "Você vence quando a outra pessoa fica sem peças, fica sem lance possível ou desiste. A partida empata quando os dois concordam ou quando ninguém consegue mais vencer. O regulamento internacional também declara empate, por exemplo, quando: a mesma posição aparece três vezes, com a mesma pessoa a jogar; os dois fazem 15 lances seguidos só com damas, sem nenhuma captura; três damas não conseguem tomar a dama sozinha em 15 lances. Em casa, o número de lances costuma variar. Combinem antes de começar."
+ },
+ {
+  "jogo": "damas",
+  "titulo": "Um exemplo de jogada",
+  "texto": "As brancas têm dois peões, as pretas têm três, e é a vez das brancas. Elas jogam 28-24 e oferecem uma peça. As pretas não têm escolha: capturar é obrigatório, e só existe 20x27. Agora o peão da 32 toma os três, um atrás do outro: 32x23x14x7. As pretas ficaram sem peças."
+ },
+ {
+  "jogo": "damas",
+  "titulo": "Como se anota",
+  "texto": "Cada casa escura tem um número, de 1 a 32. O lance simples leva um traço, 22-18; a captura leva um x, 22x15. Numa captura longa, anotam-se todas as paradas: 22x15x8."
+ },
+ {
+  "jogo": "damas",
+  "titulo": "Três enganos comuns",
+  "texto": "\"Prefiro não capturar.\" Não existe essa escolha. O exemplo acima só funciona por causa disso. \"Não capturou? Eu sopro a peça.\" O sopro, que tira do tabuleiro a peça que deixou de capturar, é costume de mesa. No regulamento, a outra pessoa decide se o lance errado é corrigido ou fica como está. \"Peão só captura para a frente.\" Nas damas brasileiras, ele captura para trás também. Outras variantes têm outra regra."
+ },
+ {
+  "jogo": "xadrez",
+  "titulo": "O objetivo",
+  "texto": "Xadrez é um jogo para duas pessoas. Cada uma comanda 16 peças, e o objetivo é um só: atacar o rei adversário sem que ele tenha como escapar. É o xeque-mate."
+ },
+ {
+  "jogo": "xadrez",
+  "titulo": "O tabuleiro",
+  "texto": "São 64 casas, claras e escuras, e todas são usadas. Ponha o tabuleiro de modo que cada pessoa tenha uma casa clara no canto direito, perto da sua mão. Cada casa tem um nome: a letra da coluna (de a até h) e o número da fileira (de 1 a 8). O rei branco começa em e1. Para não errar a dama: ela começa na casa da sua cor. A dama branca fica numa casa clara, e a preta, numa escura. As brancas começam, e depois cada lado joga uma vez."
+ },
+ {
+  "jogo": "xadrez",
+  "titulo": "Como cada peça anda",
+  "texto": "Vale para todas: não se ocupa uma casa que já tem peça sua. Se a casa tem uma peça adversária, você a captura: ela sai, e a sua fica no lugar. Ao contrário das damas, capturar não é obrigatório. A torre anda em linha reta, pela coluna ou pela fileira, quantas casas quiser. O bispo anda pelas diagonais, quantas casas quiser. Ele nunca muda de cor de casa. A dama junta a torre e o bispo. É a peça mais forte. O rei anda uma casa, em qualquer direção. Torre, bispo e dama param quando encontram uma peça: não pulam ninguém. O cavalo anda em L: duas casas numa direção e uma para o lado. É a única peça que pula as outras. O peão anda uma casa para a frente. No primeiro lance dele, pode andar duas, se as duas estiverem vazias. Ele captura na diagonal, uma casa à frente, e nunca para a frente. Peão não volta."
+ },
+ {
+  "jogo": "xadrez",
+  "titulo": "Xeque e xeque-mate",
+  "texto": "Quando uma peça ataca o rei adversário, o rei está em xeque, e a outra pessoa tem de sair do xeque naquele lance. Há três saídas: mover o rei, capturar a peça que ataca ou pôr uma peça no caminho. Se nenhuma saída existe, é xeque-mate, e a partida acaba. O rei nunca chega a ser capturado. Também é proibido fazer um lance que deixe o próprio rei atacado."
+ },
+ {
+  "jogo": "xadrez",
+  "titulo": "Três lances especiais",
+  "texto": "Promoção. O peão que chega à última fileira vira, no mesmo lance, dama, torre, bispo ou cavalo, à sua escolha. Quase sempre se escolhe a dama, e pode haver mais de uma no tabuleiro. Roque. É o único lance em que você mexe duas peças. O rei anda duas casas na direção de uma torre, e a torre passa para o outro lado dele. Só pode rocar quem cumpre tudo isto: o rei e aquela torre ainda não se mexeram; não há nenhuma peça entre os dois; o rei não está em xeque, não passa por casa atacada e não termina em casa atacada. En passant, a captura de passagem. Se um peão anda duas casas e para ao lado de um peão seu, você pode capturá-lo como se ele tivesse andado só uma. Mas só no lance seguinte; depois, perde o direito."
+ },
+ {
+  "jogo": "xadrez",
+  "titulo": "Como a partida termina",
+  "texto": "Você vence com o xeque-mate ou quando a outra pessoa desiste. A partida empata quando: quem tem a vez não está em xeque e não tem nenhum lance: é o afogamento; nenhum dos dois tem como dar mate, como em rei contra rei; os dois concordam; alguém pede o empate, com razão, porque a mesma posição apareceu três vezes, com a mesma pessoa a jogar; alguém pede o empate, com razão, porque cada lado fez 50 lances sem mexer peão e sem capturar."
+ },
+ {
+  "jogo": "xadrez",
+  "titulo": "Como se anota",
+  "texto": "O livro usa a letra da peça e a casa de chegada: Cf3 é o cavalo que vai a f3. O peão não leva letra: e4. A captura leva um x, Bxf7; o xeque, um sinal de mais, Dh5+; o mate, um sustenido, Dxf7#. O roque pequeno é O-O, e o grande, O-O-O. As letras são R (rei), D (dama), T (torre), B (bispo) e C (cavalo)."
+ },
+ {
+  "jogo": "xadrez",
+  "titulo": "Um exemplo de partida",
+  "texto": "O mate do pastor, em quatro lances: Lance: Brancas: Pretas: O que acontece. 1: e4: e5: os peões do rei andam duas casas. 2: Bc4: Cc6: o bispo mira a casa f7. 3: Dh5: Cf6: a dama também mira f7; o cavalo ataca a dama e não vê o perigo. 4: Dxf7#: : a dama toma o peão ao lado do rei, protegida pelo bispo: mate. O rei preto não pode tomar a dama, porque ficaria atacado pelo bispo. No lance 3, bastava às pretas defender f7 com g6, que ainda ataca a dama."
+ },
+ {
+  "jogo": "xadrez",
+  "titulo": "Para a primeira partida",
+  "texto": "Ocupe o centro com os peões das colunas d e e. Ponha as peças em jogo antes de atacar: primeiro os cavalos e os bispos. Faça o roque cedo. O rei fica mais protegido no canto. Antes de soltar a peça, pergunte o que a outra pessoa pode capturar. Para trocar peças, muita gente usa estes valores: peão 1, cavalo 3, bispo 3, torre 5 e dama 9. É só uma medida para ajudar; não conta ponto na partida."
+ },
+ {
+  "jogo": "21",
+  "titulo": "O objetivo",
+  "texto": "O 21 é um jogo de cada pessoa contra a banca, que é quem dá as cartas. O objetivo é somar mais pontos do que a banca, sem passar de 21. Quem passa estourou, e perde na hora."
+ },
+ {
+  "jogo": "21",
+  "titulo": "Quanto vale cada carta",
+  "texto": "Do 2 ao 10, vale o número. Valete, dama e rei valem 10. O ás vale 11. Se com isso a mão passar de 21, ele vale 1. O naipe não conta."
+ },
+ {
+  "jogo": "21",
+  "titulo": "A preparação",
+  "texto": "Use um baralho de 52 cartas, sem coringas. Cada pessoa aposta algumas fichas, que podem ser feijões: elas não valem nada fora da mesa. A banca dá duas cartas para cada pessoa e duas para si. Das cartas dela, só uma fica aberta."
+ },
+ {
+  "jogo": "21",
+  "titulo": "A vez de cada um",
+  "texto": "Na sua vez, você escolhe: pedir mais uma carta, quantas vezes quiser, enquanto não estourar; parar com o que tem. Quando todos pararam, a banca abre a carta fechada. Ela não escolhe nada: compra enquanto tiver menos de 17 e para com 17 ou mais."
+ },
+ {
+  "jogo": "21",
+  "titulo": "Quem ganha",
+  "texto": "O que aconteceu: Resultado. Você passou de 21: perde a aposta. A banca estourou, e você não: ganha o valor da aposta. Você tem mais que a banca: ganha o valor da aposta. Você venceu com 21 nas duas primeiras cartas: ganha uma vez e meia. A banca tem mais que você: perde a aposta. Os dois têm o mesmo total: empate: a aposta volta. Com 10 fichas apostadas, o 21 de duas cartas paga 15."
+ },
+ {
+  "jogo": "21",
+  "titulo": "Um exemplo de rodada",
+  "texto": "Você recebe 7♠ e 5♥: são 12. A banca mostra o 10♣. Você pede, vem o 8♦, e para com 20. A banca abre o 6♦: tem 16, e a regra a obriga a comprar. Vem o 9♠, ela chega a 25 e estoura. Você ganha."
+ },
+ {
+  "jogo": "21",
+  "titulo": "Três enganos comuns",
+  "texto": "\"Tenho de chegar a 21.\" Não. Basta ter mais que a banca. Com 13, você pode parar e torcer para ela estourar. \"Estouramos os dois, então empatou.\" Quem estoura primeiro perde na hora, e você joga antes da banca. \"Tenho dois ases: 22, estourei.\" Um deles vale 1. São 12."
+ },
+ {
+  "jogo": "truco",
+  "titulo": "O objetivo",
+  "texto": "O Truco é um jogo de quatro pessoas em duas duplas; os parceiros se sentam um em frente ao outro. O objetivo é ganhar duas das três vazas de cada mão. Cada mão vale tentos, que são os pontos, e ganha a dupla que chegar primeiro a 12. Estas são as regras do truco mineiro."
+ },
+ {
+  "jogo": "truco",
+  "titulo": "A força das cartas",
+  "texto": "O baralho tem 40 cartas: tire os 8, os 9, os 10 e os coringas. As quatro mais fortes são as manilhas. Elas têm nome, e são sempre as mesmas. Depois vêm as outras, em que o naipe não conta: os quatro 3 têm a mesma força."
+ },
+ {
+  "jogo": "truco",
+  "titulo": "A mão e a vaza",
+  "texto": "Cada pessoa recebe três cartas. Em cada vaza, cada um joga uma, na ordem da roda. Pode ser qualquer carta: não é preciso seguir o naipe. A mais forte leva a vaza, e quem a jogou sai na próxima. Se as mais fortes têm a mesma força e são de duplas diferentes, a vaza cangou: empatou, e quem saiu nela sai de novo. Quem ganha a mão: a dupla que levar duas vazas; se a primeira cangou, a dupla que levar a próxima que tiver vencedor; se a segunda ou a terceira cangou, a dupla que levou a primeira; se as três cangaram, ninguém pontua. Na mão seguinte, começa a pessoa ao lado de quem começou esta, não importa quem ganhou."
+ },
+ {
+  "jogo": "truco",
+  "titulo": "O grito: truco!",
+  "texto": "A mão vale 1 tento. Na sua vez, antes de jogar a carta, você pode gritar truco, para ela valer 3. A outra dupla responde: aceita: a mão continua, valendo 3; corre: desiste, e a sua dupla ganha o que a mão valia antes do grito; aumenta: aceita o truco e pede seis. Agora é a sua dupla que responde. Grito: Se aceitar, a mão vale: Se correr, quem gritou ganha. truco: 3: 1. seis: 6: 3. nove: 9: 6. doze: 12: 9. Uma dupla não grita duas vezes seguidas: depois do truco aceito, só a outra pode pedir seis. E dá para gritar com cartas ruins. É o blefe, a alma do jogo."
+ },
+ {
+  "jogo": "truco",
+  "titulo": "Com 11 tentos",
+  "texto": "Uma dupla tem 11: é a mão de 11. Ela escolhe se joga, e a mão vale 3, ou se corre, e a outra ganha 1. Ninguém pode gritar truco. As duas têm 11: é a mão de ferro. Também não há truco, e quem ganhar a mão ganha a partida."
+ },
+ {
+  "jogo": "truco",
+  "titulo": "Os sinais",
+  "texto": "Os parceiros podem combinar sinais, como piscar, para contar as manilhas que têm. Mostrar as cartas ou dizer quais são, não."
+ },
+ {
+  "jogo": "truco",
+  "titulo": "Três enganos comuns",
+  "texto": "\"O A♥ é manilha.\" Só o ás de espadas. O A♥ fica abaixo do 2. \"O rei é a mais forte.\" Depois das manilhas vêm o 3, o 2 e o ás. O rei vem depois deles. \"Corri, então perdi 3.\" Quem corre do truco perde o que a mão valia antes: 1."
+ },
+ {
+  "jogo": "pôquer",
+  "titulo": "O objetivo",
+  "texto": "O Pôquer da Mesa é o Texas Hold'em, de 2 a 9 pessoas, cada uma por si. Você tem duas cartas fechadas, e a mesa abre cinco para todos. O objetivo é levar o pote, as fichas apostadas. Há dois jeitos: ter a melhor mão de cinco cartas no fim, ou fazer todos os outros correrem. As fichas não valem nada fora da mesa. Feijões servem."
+ },
+ {
+  "jogo": "pôquer",
+  "titulo": "A ordem das mãos",
+  "texto": "Da mais forte para a mais fraca: Straight flush: sequência de um naipe só. Quadra: quatro cartas do mesmo valor. Full house: uma trinca e um par. Flush: cinco cartas do mesmo naipe. Sequência: cinco valores seguidos. Trinca, dois pares, par: o nome já diz. Carta alta: nada disso. Vale a maior carta. O ás é a maior carta, e também pode começar a sequência A 2 3 4 5. Entre duas mãos do mesmo tipo, ganha a de cartas maiores: o par de reis ganha do par de noves. O naipe não desempata."
+ },
+ {
+  "jogo": "pôquer",
+  "titulo": "A preparação",
+  "texto": "Use um baralho de 52 cartas, sem coringas. Na Mesa, cada pessoa começa com 1.000 fichas. Uma delas é o botão, a posição de quem dá as cartas, e ele passa para a pessoa seguinte a cada mão. Antes das cartas, as duas pessoas depois do botão fazem apostas obrigatórias: o blind pequeno, 10, e o blind grande, 20. Se só há duas pessoas, o botão põe o pequeno. Depois, cada um recebe duas cartas fechadas."
+ },
+ {
+  "jogo": "pôquer",
+  "titulo": "As quatro rodadas de apostas",
+  "texto": "Rodada: O que se abre na mesa: Cartas na mesa. pré-flop: nada: 0. flop: três cartas: 3. turn: uma carta: 4. river: uma carta: 5. Em cada rodada, na sua vez, você pode: passar, se ninguém apostou mais do que você; pagar, isto é, igualar a maior aposta; apostar ou aumentar; correr: larga as cartas e perde o que já pôs no pote. A rodada acaba quando todos os que não correram puseram o mesmo valor. Quem não tem fichas para pagar pode apostar tudo, o all-in, e disputa só a parte do pote que conseguiu cobrir."
+ },
+ {
+  "jogo": "pôquer",
+  "titulo": "Quem leva o pote",
+  "texto": "Depois da última rodada, quem não correu mostra as cartas. Cada um usa as cinco melhores entre sete: as duas suas e as cinco da mesa. No empate, o pote se divide. A Ana faz dois pares, de reis e de noves. O Bruno, com o 9♦, faz trinca de noves e leva. A Carla só tem o par de noves, que está na mesa e é de todo mundo."
+ },
+ {
+  "jogo": "pôquer",
+  "titulo": "Três enganos comuns",
+  "texto": "\"Tenho um par de noves!\" Se os dois estão na mesa, todos têm. \"Meu flush é de copas, ganha do de paus.\" O naipe não desempata. Compare as cartas mais altas. \"Tenho três pares.\" A mão tem cinco cartas. Valem os dois pares maiores e a carta mais alta que sobrar."
+ },
+ {
+  "jogo": "pôquer",
+  "titulo": "Para a primeira partida",
+  "texto": "Joguem a primeira mão com tudo aberto, para todos lerem as mãos juntos. E corra sem pena: quem corre cedo perde pouco."
+ },
+ {
+  "jogo": "paciência",
+  "titulo": "O objetivo",
+  "texto": "A Paciência se joga sozinho. O objetivo é levar as 52 cartas para as quatro fundações, uma de cada naipe, em ordem, do ás ao rei. Há muitas paciências; esta é a mais conhecida, a Klondike, a mesma do computador."
+ },
+ {
+  "jogo": "paciência",
+  "titulo": "A preparação",
+  "texto": "Use um baralho de 52 cartas, sem coringas. Faça sete colunas: a primeira com uma carta, a segunda com duas, até a sétima, com sete. Em cada coluna, só a última carta fica aberta. As 24 cartas que sobram formam o monte, fechado. Ao lado dele fica o lugar do descarte. Em cima ficam os lugares das quatro fundações, vazios."
+ },
+ {
+  "jogo": "paciência",
+  "titulo": "O que você pode fazer",
+  "texto": "Mover para uma coluna. A carta vai para cima de outra que seja um número maior e de outra cor: o 6♥ cabe no 7♠ ou no 7♣, pretos. As cartas abertas em cima dela vão junto. Abrir a carta de baixo. Se a coluna ficou sem carta aberta, vire a última. Ocupar uma coluna vazia. Só com um rei, sozinho ou com as cartas que estão em cima dele. Subir para a fundação. Cada fundação começa com o ás e sobe de um em um, no mesmo naipe: A♣, 2♣, 3♣... Uma carta por vez. Se precisar, a carta de cima de uma fundação pode voltar para uma coluna. Comprar do monte. Vire três cartas do monte para o descarte. Só a de cima pode ser jogada; quando ela sai, a seguinte fica livre. Quando o monte acaba, vire o descarte inteiro, sem embaralhar, e ele volta a ser o monte. Pode dar quantas voltas quiser."
+ },
+ {
+  "jogo": "paciência",
+  "titulo": "Um exemplo de jogada",
+  "texto": "O 6♥ está aberto na coluna da esquerda, e o 7♠, na da direita. O 6♥ vai para cima do 7♠, e a carta que estava embaixo dele se abre: é a Q♣."
+ },
+ {
+  "jogo": "paciência",
+  "titulo": "Como termina",
+  "texto": "Você vence quando as quatro fundações chegam ao rei. Se não há mais nada que ajude, a partida acabou: nem toda mesa tem solução."
+ },
+ {
+  "jogo": "paciência",
+  "titulo": "Três enganos comuns",
+  "texto": "\"6♥ em cima do 7♦.\" Não pode: os dois são vermelhos. Na coluna, as cores se alternam. \"A coluna vazia aceita qualquer carta.\" Só o rei. \"Posso pegar a segunda carta do descarte.\" Só depois que a de cima sair."
+ },
+ {
+  "jogo": "paciência",
+  "titulo": "Para a primeira partida",
+  "texto": "Prefira a jogada que abre uma carta fechada. Não esvazie uma coluna sem ter um rei para pôr no lugar. Três de cada vez está difícil? Compre uma de cada vez."
+ },
+ {
+  "jogo": "burro",
+  "titulo": "O objetivo",
+  "texto": "O Burro é um jogo de 3 a 6 pessoas, cada uma por si. O objetivo é ficar sem cartas. Não há um vencedor só: há um perdedor, o último que fica com cartas na mão. Ele é o burro."
+ },
+ {
+  "jogo": "burro",
+  "titulo": "A preparação",
+  "texto": "Use um baralho de 52 cartas, sem coringas. Cada pessoa recebe cinco cartas, e as outras formam o monte, fechado. Dentro de cada naipe, a ordem é esta, da menor para a maior: 2, 3, 4, 5, 6, 7, 8, 9, 10, J, Q, K, A. O ás é a maior."
+ },
+ {
+  "jogo": "burro",
+  "titulo": "A vez de cada um",
+  "texto": "O jogo é feito de vazas. Em cada vaza, cada pessoa joga uma carta. Quem sai põe na mesa a carta que quiser. O naipe dela é o naipe da vaza. Na ordem da roda, cada um joga uma carta desse naipe. Se tem, é obrigado a jogar. Quem não tem o naipe compra do monte, uma por uma, até achar uma carta dele, e a joga. As outras que comprou ficam na mão. Se o monte acabou, quem não tem o naipe passa. Quando todos jogaram ou passaram, a maior carta do naipe leva a vaza. As cartas da vaza saem do jogo, e quem a levou sai na próxima."
+ },
+ {
+  "jogo": "burro",
+  "titulo": "Um exemplo de vaza",
+  "texto": "A Ana sai com o 5♥: o naipe é copas. O Bruno joga o K♥. A Carla não tem copas e compra: 3♣, J♦ e, enfim, o 8♥, que ela joga. O professor joga o 2♥. O Bruno leva, e sai na próxima vaza. Ele, a Ana e o professor têm uma carta a menos. A Carla tem duas a mais: comprou três e jogou uma."
+ },
+ {
+  "jogo": "burro",
+  "titulo": "Como termina",
+  "texto": "Quem fica sem cartas sai da roda, no fim da vaza. Se foi ele quem a levou, sai na próxima a pessoa seguinte. A partida acaba quando só uma pessoa tem cartas: é o burro. Se os últimos ficam sem cartas na mesma vaza, ninguém é o burro."
+ },
+ {
+  "jogo": "burro",
+  "titulo": "Três enganos comuns",
+  "texto": "\"Levei a vaza, ganhei as cartas.\" Elas saem do jogo. Levar a vaza só dá o direito de sair na próxima. \"Tenho o naipe, mas prefiro comprar.\" Não pode. Quem tem joga. \"O A♠ ganha de qualquer carta.\" Só das de espadas. Carta de outro naipe nem entra na vaza."
+ },
+ {
+  "jogo": "burro",
+  "titulo": "Para a primeira partida",
+  "texto": "Quando for a sua vez de sair, escolha um naipe de que você tenha muitas cartas: é provável que falte aos outros, e eles compram."
+ },
+ {
+  "jogo": "cacheta",
+  "titulo": "O objetivo",
+  "texto": "A Cacheta, que em muitas casas se chama Pife, é um jogo de 2 a 6 pessoas, cada uma por si. O objetivo é arrumar as nove cartas da mão em três jogos de três. Quem consegue primeiro bate e vence."
+ },
+ {
+  "jogo": "cacheta",
+  "titulo": "O que é um jogo",
+  "texto": "Trinca: três cartas do mesmo valor, cada uma de um naipe diferente. Sequência: três cartas seguidas do mesmo naipe. O ás vem antes do 2, e nunca depois do rei."
+ },
+ {
+  "jogo": "cacheta",
+  "titulo": "A preparação",
+  "texto": "Use dois baralhos de 52 cartas, misturados, sem coringas. Por isso há cartas repetidas: dois 7♥, por exemplo. Cada pessoa recebe nove cartas. As outras formam o monte, fechado. Vire a primeira do monte ao lado dele: ela começa o lixo, aberto."
+ },
+ {
+  "jogo": "cacheta",
+  "titulo": "A vez de cada um",
+  "texto": "Compre uma carta: a de cima do monte, que você não conhece, ou a de cima do lixo, que todos viram. Descarte uma carta, aberta, em cima do lixo. Você termina a vez com nove cartas, como começou. Os jogos ficam escondidos na mão até alguém bater."
+ },
+ {
+  "jogo": "cacheta",
+  "titulo": "Como se bate",
+  "texto": "Você bate na sua vez, na hora de descartar: compra, escolhe a carta que sobra, joga-a no lixo e mostra as outras nove em três jogos. A sua mão é 4♣ 4♥ 4♠, 7♦ 8♦, J♠ Q♠ K♠ e um 2♥. Você compra o 9♦, que fecha a sequência de ouros, descarta o 2♥ e bate. Se o monte acaba antes de alguém bater, a partida empata."
+ },
+ {
+  "jogo": "cacheta",
+  "titulo": "Três enganos comuns",
+  "texto": "\"Tenho dois 7♥ e um 7♠: é trinca.\" Não. Os três naipes têm de ser diferentes. \"Este 4♦ serve na trinca e na sequência.\" Cada carta entra em um jogo só. \"Fiz uma trinca, vou pôr na mesa.\" Na Cacheta, ninguém abaixa jogo antes de bater."
+ },
+ {
+  "jogo": "cacheta",
+  "titulo": "Para a primeira partida",
+  "texto": "Arrume a mão por naipe e por valor antes de jogar. Quem arruma vê o jogo antes. Guarde cartas que esperam por duas outras: 7♦ 8♦ fecha com o 6♦ ou com o 9♦. Olhe o que os outros pegam no lixo. Isso conta o que eles estão montando."
+ },
+ {
+  "jogo": "escopa",
+  "titulo": "O objetivo",
+  "texto": "A Escopa é um jogo de 2 a 4 pessoas, cada uma por si. O objetivo é capturar cartas da mesa somando 15. Ganha quem chegar primeiro a 15 pontos, em várias rodadas."
+ },
+ {
+  "jogo": "escopa",
+  "titulo": "Quanto vale cada carta",
+  "texto": "O baralho tem 40 cartas: tire os 8, os 9, os 10 e os coringas. Repare na ordem das figuras: a dama vale menos que o valete."
+ },
+ {
+  "jogo": "escopa",
+  "titulo": "A preparação",
+  "texto": "Abra quatro cartas na mesa e dê três para cada pessoa. O resto é o monte. Quando todos ficam sem cartas na mão, dê mais três para cada um, até o monte acabar. Na mesa, não se põem mais."
+ },
+ {
+  "jogo": "escopa",
+  "titulo": "A vez de cada um",
+  "texto": "Jogue uma carta da mão. Há dois caminhos: Capturar: a sua carta, com uma ou mais da mesa, soma 15. Você leva todas, a sua também, para a sua pilha. Deixar: a carta fica aberta na mesa. Na Mesa, capturar não é obrigatório. Se você leva todas as cartas da mesa de uma vez, fez uma escopa, e ela vale um ponto. A última carta da rodada não faz escopa."
+ },
+ {
+  "jogo": "escopa",
+  "titulo": "Um exemplo de jogada",
+  "texto": "Na mesa estão 7♦ 4♣ 3♠ 2♥, e você tem a Q♠, que vale 8. Faltam 7 para 15. O segundo jeito leva mais cartas. Mas o primeiro leva o 7♦, que vale um ponto sozinho e ainda é de ouros. E cuidado: nos dois casos sobram 9 pontos na mesa. Quem tiver um 6 soma 15, leva tudo e faz escopa."
+ },
+ {
+  "jogo": "escopa",
+  "titulo": "Como se contam os pontos",
+  "texto": "No fim da rodada, as cartas que sobraram na mesa vão para quem capturou por último. Isso não é escopa. Depois, contem: O que você fez: Pontos. cada escopa: 1. mais cartas que os outros: 1. mais cartas de ouros que os outros: 1. ficou com o 7♦: 1. Se houver empate em \"mais cartas\" ou em \"mais ouros\", ninguém leva aquele ponto. Se ninguém chegou a 15, joguem outra rodada. Se dois empatam na frente com 15 ou mais, também."
+ },
+ {
+  "jogo": "escopa",
+  "titulo": "Três enganos comuns",
+  "texto": "\"O valete vale 8.\" Aqui a dama vale 8, e o valete, 9. \"Minha carta é um 5 e há um 5 na mesa: levo.\" Não. Tem de somar 15. \"Peguei as cartas que sobraram no fim: escopa!\" O que sobra no fim não conta escopa."
+ },
+ {
+  "jogo": "buraco",
+  "titulo": "O objetivo",
+  "texto": "O Buraco é um jogo de quatro pessoas em duas duplas; os parceiros se sentam um em frente ao outro. O objetivo é abaixar jogos na mesa e somar pontos. Ganha a dupla que chegar primeiro a 3.000, em várias rodadas. Esta é a versão com o lixo fechado."
+ },
+ {
+  "jogo": "buraco",
+  "titulo": "O que é um jogo",
+  "texto": "Um jogo tem três cartas ou mais: sequência, do mesmo naipe, em que o ás pode vir antes do 2 ou depois do rei; trinca, do mesmo valor. Aqui os naipes podem se repetir, e a trinca pode crescer: quatro, cinco, seis cartas. O coringa e o 2 são curingas: entram no lugar de uma carta que falta. Cada jogo aceita um curinga, no máximo. Com ele, o jogo é sujo; sem ele, limpo. Um 2 no lugar dele mesmo, numa sequência do seu naipe, é só um 2, e não suja o jogo. Não há trinca de 2. Com sete cartas ou mais, o jogo vira uma canastra, limpa ou suja, e ganha pontos a mais."
+ },
+ {
+  "jogo": "buraco",
+  "titulo": "A preparação",
+  "texto": "Use dois baralhos com os quatro coringas: 108 cartas. Cada pessoa recebe 11. Separe mais dois montes fechados de 11: são os mortos, um para cada dupla. O resto é o monte. O lixo começa vazio."
+ },
+ {
+  "jogo": "buraco",
+  "titulo": "A vez de cada um",
+  "texto": "Compre. Uma carta do monte, ou o lixo inteiro. Para pegar o lixo, você tem de usar a carta de cima na hora: num jogo novo, com duas ou mais cartas da sua mão, ou num jogo que a sua dupla já tem na mesa. As outras cartas do lixo vão para a sua mão. Abaixe, se quiser: jogos novos, ou cartas nos jogos da sua dupla. Nos da outra, não. Descarte uma carta no lixo."
+ },
+ {
+  "jogo": "buraco",
+  "titulo": "O morto e a batida",
+  "texto": "A primeira pessoa da dupla que fica sem cartas pega um morto, e ele vira a sua nova mão. Se ela abaixou todas as cartas, continua a jogar na mesma vez. Se a última saiu no descarte, o morto espera a vez seguinte. Depois disso, a dupla pode bater, isto é, terminar a rodada. Para bater, é preciso: já ter pegado o morto; ter na mesa pelo menos uma canastra limpa; descartar a última carta da mão. Se o monte acaba, um morto que ninguém pegou vira o monte. Se não há morto, a rodada termina."
+ },
+ {
+  "jogo": "buraco",
+  "titulo": "Como se contam os pontos",
+  "texto": "Carta: Pontos: : O que a dupla fez: Pontos. coringa: 20: : canastra limpa: +200. ás: 15: : canastra suja: +100. 8, 9, 10, J, Q, K e 2: 10: : bateu: +100. 3, 4, 5, 6 e 7: 5: : não pegou o morto: −100. As cartas na mesa somam. As que ficaram na mão dos dois parceiros são descontadas. Um exemplo. Ana e Carla bateram. Na mesa há esta canastra e uma trinca de damas, e a Ana ficou com 5♦ e K♣ na mão. São 250 da canastra, mais 30 das damas, mais 100 da batida, menos 15 da mão da Ana: 365 pontos."
+ },
+ {
+  "jogo": "buraco",
+  "titulo": "Três enganos comuns",
+  "texto": "\"Vou pegar o lixo porque quero a carta de baixo.\" Só se a de cima entrar num jogo na hora. \"Tenho uma canastra suja, posso bater.\" Na Mesa, a canastra da batida tem de ser limpa. \"Abaixei tudo e acabou.\" Se a dupla já pegou o morto, guarde uma carta para descartar."
+ }
+]

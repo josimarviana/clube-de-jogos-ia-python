@@ -85,6 +85,11 @@ jobs:
       - name: O robô aprende 21 jogando um milhão de mãos
         if: hashFiles('laboratorio/reforco.py') != ''
         run: python -m laboratorio.reforco
+      - name: O livro de regras em pedaços, e as dúvidas com as palavras do livro e as de casa
+        if: hashFiles('laboratorio/textos.py') != ''
+        env:
+          PYTHONUTF8: 1
+        run: python -m laboratorio.textos
   pytorch:
     runs-on: ubuntu-latest
     steps:

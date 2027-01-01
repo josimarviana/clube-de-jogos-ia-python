@@ -41,6 +41,9 @@ Este é o **laboratório do clube**: programas que jogam milhares de partidas, g
 | `laboratorio/rede-damas.json` | aula 21: os pesos já treinados, para jogar sem instalar nada |
 | `laboratorio/treino.py` | aula 21: o treino da rede, com o PyTorch. É o único arquivo que precisa dele |
 | `laboratorio/reforco.py` | aula 22: um robô que aprende a jogar 21 com a recompensa do fim da mão, e a conta exata da estratégia básica |
+| `laboratorio/regras.json` | aula 23: o livro de regras do clube, com os textos dos manuais "Como jogar" do site. Vem pronto. |
+| `laboratorio/perguntas.json` | aula 23: vinte e quatro dúvidas, cada uma com as palavras do livro e com as de casa. Vem pronto. |
+| `laboratorio/textos.py` | aula 23: os pedaços de um texto, os vetores, o cosseno e a busca da regra parecida, sem modelo pronto |
 | `tests/` | os testes, em pytest |
 | `dados/` | onde ficam os seus arquivos CSV. Não vai para o Git: a semente refaz tudo. |
 
@@ -196,6 +199,13 @@ Para ver um robô aprender 21 jogando um milhão de mãos (perto de meio minuto)
 
 ```bash
 python3 -m laboratorio.reforco
+```
+
+Para ver como uma máquina corta um texto em pedaços e acha a regra mais parecida com uma dúvida, com a aula 23:
+
+```bash
+python3 -m laboratorio.textos
+python3 -m laboratorio.textos "posso bater com uma canastra suja?"
 ```
 
 ## Como rodar os testes

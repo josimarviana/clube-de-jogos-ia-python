@@ -1,0 +1,200 @@
+[
+ {
+  "jogo": "21",
+  "regras": [
+   "Quem ganha"
+  ],
+  "livro": "O que acontece quando os dois têm o mesmo total?",
+  "casa": "Deu igual no vinte e um, e agora?"
+ },
+ {
+  "jogo": "21",
+  "regras": [
+   "Quanto vale cada carta",
+   "Três enganos comuns"
+  ],
+  "livro": "Quanto vale o ás no 21?",
+  "casa": "O A conta como onze ou como um ponto?"
+ },
+ {
+  "jogo": "21",
+  "regras": [
+   "A vez de cada um"
+  ],
+  "livro": "A banca compra com menos de 17?",
+  "casa": "Até quando quem dá as cartas continua puxando?"
+ },
+ {
+  "jogo": "damas",
+  "regras": [
+   "Capturar é obrigatório",
+   "Três enganos comuns"
+  ],
+  "livro": "Capturar é obrigatório nas damas?",
+  "casa": "Posso deixar de comer uma pedra?"
+ },
+ {
+  "jogo": "damas",
+  "regras": [
+   "Capturar é obrigatório"
+  ],
+  "livro": "O que é a lei da maioria?",
+  "casa": "Tenho dois jeitos de comer, qual sou forçado a fazer?"
+ },
+ {
+  "jogo": "damas",
+  "regras": [
+   "O peão",
+   "Três enganos comuns"
+  ],
+  "livro": "O peão pode capturar para trás?",
+  "casa": "Pedra comum come de costas?"
+ },
+ {
+  "jogo": "damas",
+  "regras": [
+   "A dama"
+  ],
+  "livro": "Quantas casas a dama anda na diagonal?",
+  "casa": "Até onde vai a pedra coroada?"
+ },
+ {
+  "jogo": "damas",
+  "regras": [
+   "Como a partida termina"
+  ],
+  "livro": "Quando a partida de damas empata?",
+  "casa": "Ninguém consegue acabar o jogo de damas, fica como?"
+ },
+ {
+  "jogo": "xadrez",
+  "regras": [
+   "Como a partida termina"
+  ],
+  "livro": "O que é o afogamento no xadrez?",
+  "casa": "O rei não está ameaçado, mas não tenho para onde mexer. Perdi?"
+ },
+ {
+  "jogo": "xadrez",
+  "regras": [
+   "Três lances especiais"
+  ],
+  "livro": "Quando posso fazer o roque?",
+  "casa": "Dá para trocar o rei de lugar com a torre?"
+ },
+ {
+  "jogo": "xadrez",
+  "regras": [
+   "Como cada peça anda"
+  ],
+  "livro": "Como o cavalo anda?",
+  "casa": "Qual é o movimento do cavalinho?"
+ },
+ {
+  "jogo": "truco",
+  "regras": [
+   "O grito: truco!"
+  ],
+  "livro": "Quanto vale a mão depois do truco aceito?",
+  "casa": "Fugi do grito, quantos pontos eu dou para eles?"
+ },
+ {
+  "jogo": "truco",
+  "regras": [
+   "A força das cartas"
+  ],
+  "livro": "Quais são as quatro manilhas?",
+  "casa": "Qual é a carta que bate todas no truco?"
+ },
+ {
+  "jogo": "truco",
+  "regras": [
+   "A mão e a vaza"
+  ],
+  "livro": "Quem ganha a mão se a primeira vaza cangou?",
+  "casa": "Empatamos a primeira rodada do truco, e agora?"
+ },
+ {
+  "jogo": "pôquer",
+  "regras": [
+   "A ordem das mãos"
+  ],
+  "livro": "O full house ganha do flush?",
+  "casa": "Cinco do mesmo naipe vencem três iguais mais duas iguais?"
+ },
+ {
+  "jogo": "pôquer",
+  "regras": [
+   "As quatro rodadas de apostas"
+  ],
+  "livro": "O que é o all-in?",
+  "casa": "Acabou meu dinheiro, ainda posso continuar na jogada?"
+ },
+ {
+  "jogo": "paciência",
+  "regras": [
+   "O que você pode fazer",
+   "Três enganos comuns"
+  ],
+  "livro": "O que posso pôr numa coluna vazia?",
+  "casa": "Sobrou um espaço livre, ponho o quê ali?"
+ },
+ {
+  "jogo": "burro",
+  "regras": [
+   "A vez de cada um",
+   "Um exemplo de vaza"
+  ],
+  "livro": "Quem não tem o naipe compra do monte?",
+  "casa": "Não tenho nenhuma de copas para jogar, o que eu faço?"
+ },
+ {
+  "jogo": "cacheta",
+  "regras": [
+   "Como se bate"
+  ],
+  "livro": "Quando posso bater na cacheta?",
+  "casa": "Juntei tudo no pife, como eu encerro?"
+ },
+ {
+  "jogo": "escopa",
+  "regras": [
+   "Como se contam os pontos"
+  ],
+  "livro": "Quanto vale ficar com o 7♦ na escopa?",
+  "casa": "Como se marca o placar da escopa?"
+ },
+ {
+  "jogo": "buraco",
+  "regras": [
+   "O morto e a batida",
+   "Três enganos comuns"
+  ],
+  "livro": "Posso bater com uma canastra suja?",
+  "casa": "Dá para encerrar a rodada do buraco só com sete cartas que têm curinga no meio?"
+ },
+ {
+  "jogo": "buraco",
+  "regras": [
+   "A vez de cada um"
+  ],
+  "livro": "Quando posso pegar o lixo?",
+  "casa": "Dá para levar a pilha de descartes inteira?"
+ },
+ {
+  "jogo": "truco",
+  "regras": [
+   "Com 11 tentos"
+  ],
+  "livro": "O que é a mão de 11?",
+  "casa": "Falta um ponto para a gente vencer, muda alguma coisa?"
+ },
+ {
+  "jogo": "burro",
+  "regras": [
+   "Como termina"
+  ],
+  "livro": "Quando a partida de burro acaba?",
+  "casa": "Os dois últimos zeraram juntos. Quem perdeu?"
+ }
+]
